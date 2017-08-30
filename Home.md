@@ -37,11 +37,11 @@ The nodes are placed in the corresponding bucket for how close it is to the curr
     2. If closer nodes are found.
          * For each response, repeat (1).
     3. If no node finds closer node than current, make asynchronous calls from remaining k closest nodes.
-* Ping
+* Ping  
     Check if server is still alive.
-* Find value
+* Find value  
     Like Lookup Node but if value is found, return it.
-* Store
+* Store  
     to be continued....
 
 
