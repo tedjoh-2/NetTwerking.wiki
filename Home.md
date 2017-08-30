@@ -15,6 +15,14 @@ Node: 160bit id
 This page!!
 
 ## Objective 1 - Understanding kademlia
+## Nodes
+A node is a server running the process.
+
+### K-Buckets
+A node has log(2^160) buckets, each bucket has k(20 in our case) slots.
+A bucket contains information about other nodes (ip, port, id) in the network.
+The nodes are placed in the corresponding bucket for how close it is to the current node(How many bits match this current node id).
+
 ### Bucket insertions
 1. choose correct bucket.
 2. If node already exists, move to bottom.
