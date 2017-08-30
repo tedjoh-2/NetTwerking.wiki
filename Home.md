@@ -7,12 +7,21 @@ TODO....
 Docker, and more...
 
 ## System architecture description and an overview of the implementation. Motivate all design choices you have made.
-Inset UML
+Insert UML...
+Node: 160bit id
+
   
 ## Links to code
 This page!!
 
 ## Objective 1 - Understanding kademlia
+### Bucket insertions
+1 choose correct bucket.
+2 If node already exists, move to bottom.
+3 If node does not exist, and bucket not full, add to bottom.
+4 If bucket full, ping least recently seen node. 
+*If disconnected, remove it and add new node to bottom.
+*If still alive, move to bottom, discard new node.
 
 ## Objective 2 - Fully working kademlia
 
