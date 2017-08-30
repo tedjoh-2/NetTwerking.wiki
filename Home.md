@@ -16,12 +16,12 @@ This page!!
 
 ## Objective 1 - Understanding kademlia
 ### Bucket insertions
-1    choose correct bucket.
-2    If node already exists, move to bottom.
-3    If node does not exist, and bucket not full, add to bottom.
-4    If bucket full, ping least recently seen node. 
-     *If disconnected, remove it and add new node to bottom.
-     *If still alive, move to bottom, discard new node.
+1. choose correct bucket.
+2. If node already exists, move to bottom.
+3. If node does not exist, and bucket not full, add to bottom.
+4. If bucket full, ping least recently seen node. 
+     * If disconnected, remove it and add new node to bottom.
+     * If still alive, move to bottom, discard new node.
 
 ## Objective 2 - Fully working kademlia
 
