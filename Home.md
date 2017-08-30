@@ -11,3 +11,9 @@ Inset UML
   
 ## Links to code
 This page!!
+
+## Objective 1 - Understanding kademlia
+
+## Objective 2 - Fully working kademlia
+
+## Objective 3 - File system
