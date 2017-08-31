@@ -1,6 +1,6 @@
 # Welcome to the NetTwerking wiki!
 
-## Use-cases, requirements, assumptions.  
+## Use-cases.  
 ### Use case Ping:
 A node has a full bucket and wants to add another node to it. It then sends a ping to the least recently seen node, if no answer is received, it deletes it and adds the new node to the bucket.
 
@@ -12,6 +12,13 @@ A Node sends out asynchronous calls to other known nodes in the network to find 
 
 ### Use case store:
 A node wants to store a value in the network, so it sends it out to the closest neighbours based on a hash id from the value.
+
+## Requirements
+TODO...
+
+## Assumptions
+1. All nodes are on the same network, so no ICE Protocol is needed(yet).
+2. No node id's will be the same, due to 160 bit id length.
 
 ## Frameworks and tools you are using.  
 * Docker for containerization.
