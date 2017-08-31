@@ -22,7 +22,7 @@ TODO...
 
 ## Frameworks and tools you are using.  
 * Docker for containerization.
-* Json for communication.
+* Json for marshallization.
 * and more...
 
 ## System architecture description and an overview of the implementation. Motivate all design choices you have made.
