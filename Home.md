@@ -1,7 +1,17 @@
 # Welcome to the NetTwerking wiki!
 
 ## Use-cases, requirements, assumptions.  
-TODO....
+### Use case Ping:
+A node has a full bucket and wants to add another node to it. It then sends a ping to the least recently seen node, if no answer is received, it deletes it and adds the new node to the bucket.
+
+### Use case Lookup Node:
+A Node sends out asynchronous calls to other known nodes to find a certain node.
+
+### Use case Lookup value:
+A Node sends out asynchronous calls to other known nodes in the network to find a certain stored value.
+
+### Use case store:
+A node wants to store a value in the network, so it sends it out to the closest neighbours based on a hash id from the value.
 
 ## Frameworks and tools you are using.  
 * Docker for containerization.
